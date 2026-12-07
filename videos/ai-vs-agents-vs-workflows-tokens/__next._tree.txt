@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/3ial3ar7my9bb.css","style"]
+:HL["/_next/static/chunks/375b5j4z2m49v.css","style"]
 :HL["/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9f5be66613d9c872-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/abc90e3a599e849c-s.p.2y2uoi4t910qy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"ai-vs-agents-vs-workflows-tokens","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"videos","h":64,"c":"$Q2"}]]
-0:{"b":"YewlrWdX0s3YL3LC4IZct","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"OT4YZdfNjddZaYetg_FUA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
