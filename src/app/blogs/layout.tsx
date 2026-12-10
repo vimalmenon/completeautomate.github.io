@@ -16,7 +16,7 @@ export default function BlogsLayout({
           <p className="text-xs font-semibold tracking-[0.34em] text-primary uppercase">
             Blog Library
           </p>
-          <h1 className="mt-4 text-4xl font-semibold tracking-[-0.05em] text-foreground sm:text-5xl">
+          <h1 className="mt-4 text-3xl font-semibold tracking-[-0.05em] text-foreground sm:text-5xl">
             <Link className="transition hover:text-primary" href="/blogs">
               Nested navigation for readers who want the map before the article.
             </Link>

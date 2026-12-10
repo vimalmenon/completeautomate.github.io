@@ -153,7 +153,7 @@ export default async function BlogPostPage({
           &larr; Back to Blog
         </Link>
 
-        <article className="mt-6 rounded-[2rem] border border-border/60 bg-surface/75 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
+        <article className="mt-6 rounded-[2rem] border border-border/60 bg-surface/75 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
           <header>
             <div className="flex flex-wrap items-center gap-3">
               <span className="rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-xs font-semibold tracking-[0.18em] text-primary uppercase">

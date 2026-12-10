@@ -34,7 +34,7 @@ export default function BlogsPage(): JSX.Element {
         <section
           key={collection.id}
           id={collection.id}
-          className="rounded-[2rem] border border-border/60 bg-surface/75 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl"
+          className="rounded-[2rem] border border-border/60 bg-surface/75 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl"
         >
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-[0.3em] text-primary uppercase">

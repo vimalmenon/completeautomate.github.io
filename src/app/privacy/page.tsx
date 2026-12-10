@@ -4,7 +4,7 @@ export default function PrivacyPolicyPage(): JSX.Element {
   return (
     <div className="px-6 py-16 sm:py-20">
       <div className="mx-auto max-w-4xl">
-        <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.12)] backdrop-blur-xl sm:p-12">
+        <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.12)] backdrop-blur-xl sm:p-12">
           <p className="text-xs font-semibold tracking-[0.34em] text-primary uppercase">
             Privacy Policy
           </p>

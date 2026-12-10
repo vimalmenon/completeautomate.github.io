@@ -44,7 +44,7 @@ export default function Home(): JSX.Element {
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-xs font-semibold tracking-[0.28em] text-primary uppercase">
               Sleek Automation Systems
             </div>
-            <h1 className="mt-6 max-w-3xl text-5xl font-semibold tracking-[-0.06em] text-foreground sm:text-6xl lg:text-7xl">
+            <h1 className="mt-6 max-w-3xl text-3xl font-semibold tracking-[-0.06em] text-foreground sm:text-6xl lg:text-7xl">
               AI automation that feels precise, fast, and invisible.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-muted sm:text-xl">
@@ -144,7 +144,7 @@ export default function Home(): JSX.Element {
 
       <ScrollReveal>
         <section className="px-6 py-8 sm:py-12">
-          <div className="mx-auto max-w-6xl rounded-[2rem] border border-border/60 bg-surface/70 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.12)] backdrop-blur-xl sm:p-10">
+          <div className="mx-auto max-w-6xl rounded-[2rem] border border-border/60 bg-surface/70 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.12)] backdrop-blur-xl sm:p-10">
             <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
               <ScrollReveal delay={100} duration={600}>
                 <div>
@@ -157,7 +157,7 @@ export default function Home(): JSX.Element {
                 </div>
               </ScrollReveal>
               <ScrollReveal delay={250} duration={600}>
-                <blockquote className="rounded-[1.5rem] border border-border/50 bg-background/60 p-8">
+                <blockquote className="rounded-[1.5rem] border border-border/50 bg-background/60 p-5">
                   <p className="text-lg leading-8 text-foreground/85">
                     &ldquo;CompleteAutomate cut our invoice processing time by 80%. It removed the
                     bottleneck without making the workflow harder for the team.&rdquo;

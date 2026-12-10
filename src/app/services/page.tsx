@@ -202,7 +202,7 @@ export default function ServicesPage(): JSX.Element {
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-xs font-semibold tracking-[0.28em] text-primary uppercase">
               AI Workflow Automation Services
             </div>
-            <h1 className="mt-6 text-4xl font-semibold tracking-[-0.05em] text-foreground sm:text-5xl lg:text-6xl">
+            <h1 className="mt-6 text-3xl font-semibold tracking-[-0.05em] text-foreground sm:text-5xl lg:text-6xl">
               AI automation designed for small business operations.
             </h1>
             <p className="mt-6 max-w-3xl text-lg leading-8 text-muted sm:text-xl">
@@ -236,7 +236,7 @@ export default function ServicesPage(): JSX.Element {
         <section className="mt-20 space-y-20">
           {services.map((service, index) => (
             <ScrollReveal key={service.title} delay={index * 100} duration={600}>
-              <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
+              <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
                 <div className="grid gap-8 lg:grid-cols-[1fr_1.5fr] lg:items-start">
                   <div>
                     <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-3xl text-primary">
@@ -301,7 +301,7 @@ export default function ServicesPage(): JSX.Element {
         {/* FAQ Section */}
         <ScrollReveal delay={500} duration={600}>
           <section className="mt-20">
-            <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-8 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
+            <div className="rounded-[2rem] border border-border/60 bg-surface/75 p-5 shadow-[0_24px_60px_rgb(15_23_42/0.1)] backdrop-blur-xl sm:p-12">
               <h2 className="text-2xl font-semibold tracking-[-0.04em] text-foreground">
                 Frequently Asked Questions About AI Automation
               </h2>
