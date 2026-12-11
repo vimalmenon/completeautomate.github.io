@@ -5,4 +5,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"vector-embeddings-explained","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"videos","h":64,"c":"$Q2"}]]
-0:{"b":"1SRc0JVn7McKCCt9Xd2SF","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"zt_hUST0p-6q8SYOXa2HX","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
